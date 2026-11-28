@@ -55,5 +55,8 @@ function attachTransactionEvents() {
 }
 
 window.addEventListener('hashchange', handleRoute);
-window.addEventListener('DOMContentLoaded', handleRoute);
+window.addEventListener('DOMContentLoaded', () => {
+  handleRoute();
+  console.log('[HomeBudget] Offline budget app initialized.');
+});
 handleRoute();
